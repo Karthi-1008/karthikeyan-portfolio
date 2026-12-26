@@ -1,0 +1,77 @@
+{
+ "_example": {
+  "name": "",
+  "description": "",
+  "image": "assets/shot.png",
+  "url": "",
+  "skills": [
+   "Python"
+  ],
+  "tag": ""
+ },
+ "projects": [
+  {
+   "name": "QPMS — Question Paper Management System",
+   "description": "College project built in collaboration with M Nitish (vibecoded). Web-based application for colleges and departments to create structured question papers (sections, marks, difficulty levels), organize and search them by course/semester/subject/faculty, manage users via an admin dashboard with role-based access (Admin, Faculty, Reviewer), and export PDFs with version control.",
+   "image": "",
+   "url": "https://github.com/Karthi-1008/QPMS---Question-Paper-Management-System",
+   "skills": []
+  },
+  {
+   "name": "MOC (My Own Server)",
+   "description": "Turns an old Android phone (via Termux) into a Telegram-controlled remote downloader and file server using a hybrid aria2/wget engine, FileBrowser web UI, and Cloudflare Tunnel with no port forwarding.",
+   "image": "",
+   "url": "https://github.com/Karthi-1008/MOC",
+   "skills": [
+    "Python"
+   ]
+  },
+  {
+   "name": "Driver Scoring System (DSS)",
+   "description": "Madras MindWorks internship project. Predicts driving behavior quality (driver score, risk percentage, and SAFE/NORMAL/RISKY category) from simulator (ETS2) and real vehicle telemetry (OBD-II/CAN-BUS) using Python, Flask, React, Tailwind CSS, Recharts, and scikit-learn.",
+   "image": "",
+   "url": "https://github.com/Karthi-1008/Driver-Scoring-System-DSS-",
+   "skills": [
+    "Python",
+    "Machine Learning",
+    "Data Cleaning",
+    "Model Deployment"
+   ]
+  },
+  {
+   "name": "Phygital Interaction",
+   "description": "Proof of concept for the Madras MindWorks internship. Offline Android (Kotlin + CameraX) app that detects and identifies physical Kinder Joy toys in real time using a custom-trained YOLO model exported to ONNX and run on-device via ONNX Runtime.",
+   "image": "",
+   "url": "https://github.com/Karthi-1008/Phygital_Interaction",
+   "skills": [
+    "Machine Learning",
+    "Exploratory Data Analysis",
+    "Model Deployment"
+   ]
+  },
+  {
+   "name": "SoundProof — Speaker Verification System",
+   "description": "Internal utility tool for the Madras MindWorks internship. Speaker verification toolkit (Python CLI and FastAPI web studio) powered by SpeechBrain ECAPA-TDNN comparing reference and candidate audio files with cosine similarity scores (MATCH / PARTIAL / NO MATCH). Live demo: https://sound-proof-bay.vercel.app",
+   "image": "",
+   "url": "https://github.com/Karthi-1008/sound_proof",
+   "skills": [
+    "Python",
+    "FFmpeg",
+    "Machine Learning",
+    "Model Deployment"
+   ]
+  },
+  {
+   "name": "Signal_Stay",
+   "description": "Telecom customer churn prediction ML project comparing Churned vs Stayed customers. Includes exploratory data analysis, preprocessing, Logistic Regression with RandomizedSearchCV in Jupyter Notebook, and a saved churn_pipeline.joblib model.",
+   "image": "",
+   "url": "https://github.com/Karthi-1008/Signal_Stay",
+   "skills": [
+    "Python",
+    "Machine Learning",
+    "Exploratory Data Analysis",
+    "Data Cleaning"
+   ]
+  }
+ ]
+}

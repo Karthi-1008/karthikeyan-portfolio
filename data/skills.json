@@ -1,0 +1,195 @@
+{
+ "_help": "level: beginner | intermediate | advanced | expert (empty hides the plant). type: any heading. logo: a file name in assets/logos without .svg. projects: [{name,url}]",
+ "skills": [
+  {
+   "name": "Python",
+   "type": "Languages",
+   "logo": "python",
+   "level": "advanced",
+   "learned": "Python 101 for Data Science (IBM), GeeksforGeeks Python course, Kaggle Python Coder badge",
+   "learnedLink": "https://www.kaggle.com/certification/badges/karthikeyan100/30",
+   "used": "Used across MOC (Termux Telegram server), Driver Scoring System (DSS), SoundProof (CLI and FastAPI speaker verification), and Signal_Stay churn modeling.",
+   "projects": [
+    {
+     "name": "MOC (My Own Server)",
+     "url": "https://github.com/Karthi-1008/MOC"
+    },
+    {
+     "name": "Driver Scoring System (DSS)",
+     "url": "https://github.com/Karthi-1008/Driver-Scoring-System-DSS-"
+    },
+    {
+     "name": "SoundProof — Speaker Verification System",
+     "url": "https://github.com/Karthi-1008/sound_proof"
+    },
+    {
+     "name": "Signal_Stay",
+     "url": "https://github.com/Karthi-1008/Signal_Stay"
+    }
+   ]
+  },
+  {
+   "name": "LangChain",
+   "type": "Frameworks",
+   "logo": "langchain",
+   "level": "beginner",
+   "learned": "Introduction to LangChain, LangChain Academy",
+   "learnedLink": "https://academy.langchain.com/certificates/ldktfhv9il",
+   "used": "",
+   "projects": []
+  },
+  {
+   "name": "Power BI",
+   "type": "Software and apps",
+   "logo": "",
+   "level": "beginner",
+   "learned": "",
+   "learnedLink": "",
+   "used": "",
+   "projects": []
+  },
+  {
+   "name": "DBMS",
+   "type": "Software and apps",
+   "logo": "",
+   "level": "intermediate",
+   "learned": "",
+   "learnedLink": "",
+   "used": "Database Administration Internship at yourit.team",
+   "projects": []
+  },
+  {
+   "name": "FFmpeg",
+   "type": "Software and apps",
+   "logo": "ffmpeg",
+   "level": "",
+   "learned": "",
+   "learnedLink": "",
+   "used": "Audio handling in SoundProof (internal speaker verification utility tool for Madras MindWorks internship).",
+   "projects": [
+    {
+     "name": "SoundProof — Speaker Verification System",
+     "url": "https://github.com/Karthi-1008/sound_proof"
+    }
+   ]
+  },
+  {
+   "name": "MKVToolNix",
+   "type": "Software and apps",
+   "logo": "",
+   "level": "intermediate",
+   "learned": "",
+   "learnedLink": "",
+   "used": "",
+   "projects": []
+  },
+  {
+   "name": "AI Agents",
+   "type": "Techniques",
+   "logo": "",
+   "level": "intermediate",
+   "learned": "Building AI Voice Agents for Production, DeepLearning.AI",
+   "learnedLink": "https://www.deeplearning.ai/accomplishments/2502d43c-2db1-48bc-a7fd-6b0d1b5c8603",
+   "used": "",
+   "projects": []
+  },
+  {
+   "name": "NLP",
+   "type": "Techniques",
+   "logo": "",
+   "level": "beginner",
+   "learned": "",
+   "learnedLink": "",
+   "used": "",
+   "projects": []
+  },
+  {
+   "name": "Machine Learning",
+   "type": "Methods",
+   "logo": "",
+   "level": "intermediate",
+   "learned": "",
+   "learnedLink": "",
+   "used": "Data Science Internship at Madras MindWorks: trained and evaluated models (Driver Scoring System, Phygital Interaction, SoundProof). Also built Signal_Stay churn prediction.",
+   "projects": [
+    {
+     "name": "Driver Scoring System (DSS)",
+     "url": "https://github.com/Karthi-1008/Driver-Scoring-System-DSS-"
+    },
+    {
+     "name": "Phygital Interaction",
+     "url": "https://github.com/Karthi-1008/Phygital_Interaction"
+    },
+    {
+     "name": "SoundProof — Speaker Verification System",
+     "url": "https://github.com/Karthi-1008/sound_proof"
+    },
+    {
+     "name": "Signal_Stay",
+     "url": "https://github.com/Karthi-1008/Signal_Stay"
+    }
+   ]
+  },
+  {
+   "name": "Exploratory Data Analysis",
+   "type": "Methods",
+   "logo": "",
+   "level": "intermediate",
+   "learned": "",
+   "learnedLink": "",
+   "used": "Dataset analysis for Phygital Interaction (class, split, image, and bounding-box distributions) and Signal_Stay telecom churn EDA.",
+   "projects": [
+    {
+     "name": "Phygital Interaction",
+     "url": "https://github.com/Karthi-1008/Phygital_Interaction"
+    },
+    {
+     "name": "Signal_Stay",
+     "url": "https://github.com/Karthi-1008/Signal_Stay"
+    }
+   ]
+  },
+  {
+   "name": "Data Cleaning",
+   "type": "Methods",
+   "logo": "",
+   "level": "intermediate",
+   "learned": "",
+   "learnedLink": "",
+   "used": "Data Science Internship at Madras MindWorks: cleaned and preprocessed data (Driver Scoring System). Also preprocessed telecom churn data in Signal_Stay.",
+   "projects": [
+    {
+     "name": "Driver Scoring System (DSS)",
+     "url": "https://github.com/Karthi-1008/Driver-Scoring-System-DSS-"
+    },
+    {
+     "name": "Signal_Stay",
+     "url": "https://github.com/Karthi-1008/Signal_Stay"
+    }
+   ]
+  },
+  {
+   "name": "Model Deployment",
+   "type": "Methods",
+   "logo": "",
+   "level": "intermediate",
+   "learned": "",
+   "learnedLink": "",
+   "used": "Data Science Internship at Madras MindWorks: deployed a model on localhost (Driver Scoring System Flask API), on-device ONNX Runtime in Phygital Interaction (Android), and SoundProof FastAPI web studio.",
+   "projects": [
+    {
+     "name": "Driver Scoring System (DSS)",
+     "url": "https://github.com/Karthi-1008/Driver-Scoring-System-DSS-"
+    },
+    {
+     "name": "Phygital Interaction",
+     "url": "https://github.com/Karthi-1008/Phygital_Interaction"
+    },
+    {
+     "name": "SoundProof — Speaker Verification System",
+     "url": "https://github.com/Karthi-1008/sound_proof"
+    }
+   ]
+  }
+ ]
+}

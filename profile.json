@@ -1,0 +1,36 @@
+{
+  "_instructions": "Replace each YOUR_... value with the real one. Leave a value as an empty string to hide it on the site. Do not rename keys.",
+  "personal": {
+    "fullName": "A Karthikeyan",
+    "displayName": "Karthikeyan",
+    "role": "AI Engineer",
+    "about": "YOUR_ONE_LINE_ABOUT",
+    "location": "Chennai",
+    "signatureImage": "assets/signature.jpg",
+    "resumeUrl": "YOUR_RESUME_LINK"
+  },
+  "contact": {
+    "email": "",
+    "phone": "",
+    "whatsapp": "",
+    "telegram": "https://t.me/Karthik24fhf"
+  },
+  "techPlatforms": {
+    "github": "https://github.com/Karthi-1008",
+    "huggingface": "https://huggingface.co/karthi1008",
+    "kaggle": "https://www.kaggle.com/karthikeyan100",
+    "linkedin": "https://www.linkedin.com/in/a-karthi",
+    "leetcode": "https://leetcode.com/u/Rgv3RY1Ct2/",
+    "hackerrank": "https://www.hackerrank.com/profile/kthi83091",
+    "geeksforgeeks": "https://www.geeksforgeeks.org/profile/akarthi",
+    "devto": "https://dev.to/karthi-1008",
+    "medium": "https://medium.com/@kthi83091"
+  },
+  "socialMedia": {
+    "x": "https://x.com/karthikeya20061",
+    "instagram": "https://www.instagram.com/karthi_offical_10/",
+    "threads": "https://www.threads.com/@karthi_offical_10",
+    "discord": "https://discord.com/users/857214865680236554",
+    "reddit": "https://www.reddit.com/user/Karthi24fhf/"
+  }
+}
