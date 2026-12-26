@@ -1,4 +1,6 @@
 AGENTS.md
 skills.json
 profile.local.json
+.env
+.env.*
 dist/

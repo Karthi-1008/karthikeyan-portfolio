@@ -43,9 +43,9 @@ function sign(data){return new Promise(done=>{
       el.onclick=()=>openSkill(s);el.style.setProperty("--i",chips.length);box.lastChild.append(el);
       const ghost=document.createElement('div');ghost.className='ghost';ghost.innerHTML=el.innerHTML;ghost.firstChild.tabIndex=-1;$('#tray').append(ghost);ghost.style.border='0';chips.push({el,ghost})});
   });
-  $('#plist').innerHTML=pr.projects.map(p=>`<article class="proj"><h3>${esc(p.name)}</h3><div>${p.image?`<img src="${esc(p.image)}" alt="${esc(p.name)}" loading="lazy">`:''}<p>${esc(p.description)}</p>${(p.skills||[]).map(n=>`<button class="sticker" data-s="${esc(n)}">${esc(n)}</button>`).join('')}<br>${link(p.url,'Open project')}</div></article>`).join('')||'<p>New projects are being cut and pasted. Check back soon.</p>';
+  $('#plist').innerHTML=pr.projects.map(p=>`<article class="proj"><h3>${esc(p.name)}</h3><div>${p.image?`<img src="${esc(p.image)}" alt="${esc(p.name)}" loading="lazy">`:''}<p>${esc(p.description)}</p>${(p.skills||[]).map(n=>`<button class="sticker" data-s="${esc(n)}">${esc(n)}</button>`).join('')}<br>${link(p.liveUrl,'Live demo')}${link(p.url,'Open project')}</div></article>`).join('')||'<p>New projects are being cut and pasted. Check back soon.</p>';
   $('#plist').onclick=e=>{const s=sk.skills.find(x=>x.name===e.target.dataset.s);if(s)openSkill(s)};
-  $('#wall').innerHTML=ce.map(c=>`<article class="cert ${esc(c.kind)}"><img src="assets/${c.kind==='badge'?'medal':c.kind==='physical'?'pin':'clip'}.webp" alt=""><h3>${esc(c.title)}</h3><p>${esc(c.issuer)}<br>${esc(c.date)}</p>${link(c.url,'View proof')}</article>`).join('');
+  $('#wall').innerHTML=ce.map(c=>`<article class="cert ${esc(c.kind)}"><img src="assets/${c.kind==='badge'?'medal':c.kind==='physical'?'pin':'clip'}.webp" alt=""><h3>${esc(c.title)}</h3><p>${esc(c.issuer)}<br>${esc(c.date)}</p>${link(c.offerUrl,'Offer letter')}${link(c.url,'View proof')}</article>`).join('');
   const C=me.contact||{},env=$('#env'),addr=$('#addr');
   const topLines=[ok(P.fullName)?`<span>${esc(P.fullName)}</span>`:'',ok(C.email)?link('mailto:'+C.email,C.email,''):''].filter(Boolean).join('');
   const rawBot=[ok(C.phone)?link('tel:'+C.phone.replace(/\s/g,''),C.phone,''):'',link(C.whatsapp,'WhatsApp','')].filter(Boolean);

@@ -62,7 +62,7 @@
    "name": "FFmpeg",
    "type": "Software and apps",
    "logo": "ffmpeg",
-   "level": "",
+   "level": "intermediate",
    "learned": "",
    "learnedLink": "",
    "used": "Audio handling in SoundProof (internal speaker verification utility tool for Madras MindWorks internship).",

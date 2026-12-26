@@ -15,6 +15,7 @@
    "description": "College project built in collaboration with M Nitish (vibecoded). Web-based application for colleges and departments to create structured question papers (sections, marks, difficulty levels), organize and search them by course/semester/subject/faculty, manage users via an admin dashboard with role-based access (Admin, Faculty, Reviewer), and export PDFs with version control.",
    "image": "",
    "url": "https://github.com/Karthi-1008/QPMS---Question-Paper-Management-System",
+   "liveUrl": "https://qpms-srm.vercel.app/",
    "skills": []
   },
   {
@@ -51,9 +52,10 @@
   },
   {
    "name": "SoundProof — Speaker Verification System",
-   "description": "Internal utility tool for the Madras MindWorks internship. Speaker verification toolkit (Python CLI and FastAPI web studio) powered by SpeechBrain ECAPA-TDNN comparing reference and candidate audio files with cosine similarity scores (MATCH / PARTIAL / NO MATCH). Live demo: https://sound-proof-bay.vercel.app",
+   "description": "Internal utility tool for the Madras MindWorks internship. Speaker verification toolkit (Python CLI and FastAPI web studio) powered by SpeechBrain ECAPA-TDNN comparing reference and candidate audio files with cosine similarity scores (MATCH / PARTIAL / NO MATCH).",
    "image": "",
    "url": "https://github.com/Karthi-1008/sound_proof",
+   "liveUrl": "https://sound-proof-bay.vercel.app",
    "skills": [
     "Python",
     "FFmpeg",

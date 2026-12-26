@@ -1,8 +1,190 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Karthikeyan</title>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>A Karthikeyan</title>
 <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Nunito:wght@400;800&family=Bebas+Neue&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css"></head><body>
-<div id="loader"><div id="sig"><img id="ink" src="assets/signature.webp" alt="Karthikeyan"><img id="hand" src="assets/hand-pen.webp" alt=""></div></div>
-<header><h1 id="name">Karthikeyan</h1><p id="about">I’m an AI engineer who builds things people can actually use.</p><div id="tray"></div><img id="scissors" src="assets/scissors-open.webp" alt=""></header>
+<div id="loader"><div id="sig"><img id="ink" src="assets/signature.webp" alt="A Karthikeyan"><img id="hand" src="assets/hand-pen.webp" alt=""></div></div>
+<header><h1 id="name">A Karthikeyan</h1><p id="about">I’m an AI engineer who builds things people can actually use.</p><div id="tray"></div><img id="scissors" src="assets/scissors-open.webp" alt=""></header>
 <main><section id="skills"><h2>What I know</h2><div id="board"></div></section>
+<!-- EXPERIENCE:START -->
+<section id="experience">
+  <h2>Experience</h2>
+  <div id="exp-trail">
+    <div id="exp-trail-img" aria-hidden="true"></div>
+    <div id="exp-walker" aria-hidden="true">
+      <img src="assets/experience/walker-1.webp" alt="">
+      <img src="assets/experience/walker-2.webp" alt="" class="on">
+      <img src="assets/experience/walker-3.webp" alt="">
+    </div>
+    <ol id="exp-stops"></ol>
+  </div>
+</section>
+
+<style>
+#experience{padding:64px max(18px,calc((100% - 1100px)/2)) 96px;background:url(assets/paper-light.webp),#f6efe2;color:#2b2320;font-family:Nunito,system-ui,sans-serif}
+#experience h2{font-family:Caveat,cursive;font-size:clamp(2.4rem,6vw,4rem);margin-bottom:32px}
+#exp-trail{position:relative;display:flex;gap:28px;align-items:stretch}
+#exp-trail-img{width:84px;flex:none;align-self:stretch;background:url(assets/experience/trail.webp) center top/100% auto repeat-y;filter:drop-shadow(2px 4px 3px #0003)}
+#exp-walker{position:absolute;left:16px;top:0;width:52px;height:64px;transition:top .18s linear;z-index:3;filter:drop-shadow(2px 4px 2px #0004);pointer-events:none}
+#exp-walker img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;opacity:0}
+#exp-walker img.on{opacity:1}
+#exp-stops{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:38px;flex:1;min-width:0}
+.exp-stop{position:relative}
+.exp-stop .exp-card{position:relative;background:#fffaf0;border:1px solid #dfd1ba;box-shadow:4px 6px 0 #0002;padding:18px 20px 20px}
+.exp-stop.milestone .exp-card{border-left:6px solid #efbd00}
+.exp-card h3{font-family:Caveat,cursive;font-size:1.75rem;margin:0 0 2px;line-height:1.15}
+.exp-role{font-weight:800;font-size:.95rem;color:#5a4b3a}
+.exp-when{font-size:.85rem;color:#8a7a66;margin-bottom:10px}
+.exp-body{position:relative;min-height:98px}
+.exp-full{font-size:.95rem;line-height:1.5;max-width:62ch;opacity:0;transition:opacity .35s .15s;padding:6px 0 2px}
+.exp-stop.peeled .exp-full{opacity:1}
+.exp-links{display:flex;flex-wrap:wrap;gap:10px;margin-top:10px}
+.exp-full a{display:inline-block;background:#efbd00;color:#14100c;font-weight:800;text-decoration:none;padding:6px 13px;box-shadow:3px 3px 0 #0002}
+.exp-tag{position:absolute;inset:0;border:0;padding:12px 130px 12px 18px;margin:0;cursor:pointer;background:url(assets/paper-light.webp),#ede2cc;box-shadow:0 3px 8px #0002;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;text-align:left;width:100%;font-family:inherit;color:#3d3126;transform-origin:left top;overflow:hidden}
+.exp-tag>img{position:absolute;top:0;right:0;height:100%;width:auto;max-width:100%;object-fit:contain;display:block;pointer-events:none;-webkit-mask-image:linear-gradient(to right,transparent,#000 32%);mask-image:linear-gradient(to right,transparent,#000 32%)}
+.exp-teaser,.exp-peel-hint{position:relative;z-index:1}
+.exp-teaser{font:700 clamp(1rem,2.6vw,1.25rem)/1.2 Caveat,cursive;color:#2b2320}
+.exp-peel-hint{font-size:.78rem;font-weight:800;color:#6f5c47;margin-top:4px;letter-spacing:.02em}
+.exp-tag:focus-visible{outline:3px solid #1c63b8;outline-offset:-3px}
+.exp-corner{position:absolute;right:0;top:0;width:54px;height:54px;cursor:grab;z-index:2;touch-action:none}
+.exp-stop.peeled .exp-tag{pointer-events:none;animation:exp-peel .55s ease forwards}
+@keyframes exp-peel{to{transform:translateY(-130%) rotate(-12deg);opacity:0}}
+@keyframes exp-gust{0%,100%{transform:rotate(0) translateY(0)}50%{transform:rotate(-1.8deg) translateY(-3px)}}
+.exp-tag.gust{animation:exp-gust .5s ease-in-out}
+@media(prefers-reduced-motion:reduce){.exp-stop.peeled .exp-tag{animation:none;opacity:0}.exp-tag.gust{animation:none}.exp-full{transition:none}}
+@media(max-width:620px){#exp-trail-img,#exp-walker{display:none}#exp-trail{display:block}.exp-tag{padding-right:64px}}
+</style>
+
+<script>
+(function(){
+  // --- EDIT THIS: one entry per stop, in order (school -> college -> work) ---
+  var STOPS = [
+    { kind:"school", title:"Leo Academy of Excellence", role:"Computer Science",
+      when:"May 2010 – Mar 2025",
+      teaser:"Where it started: Computer Science all through school.",
+      full:"Completed schooling with a focus on Computer Science at Leo Academy of Excellence.",
+      links:[] },
+    { kind:"college", title:"SRM IST, Vadapalani Campus", role:"BCA Data Science",
+      when:"2024 – Present",
+      teaser:"Now studying Data Science at the college level.",
+      full:"Pursuing a BCA in Data Science at SRM Institute of Science and Technology, Vadapalani.",
+      links:[] },
+    { kind:"work", title:"Madras MindWorks Pvt Ltd", role:"Data Science Intern",
+      when:"May 2026 – Aug 2026 · 4 mos · On-site",
+      teaser:"Contributing to an end-to-end machine learning project.",
+      full:"Working on cleaning and preprocessing data, training and evaluating ML models, and deploying the final model in a localhost environment.",
+      links:[
+        {label:"Offer letter", url:"https://drive.google.com/file/d/1nvjWGritdvJvPqFB26JL_U6itCstPSox/view"},
+        {label:"Completion letter", url:"https://drive.google.com/file/d/1Y4EfjEJ9e0TZdXgABi4lwUs9uSFwHBss/view"}
+      ]},
+    { kind:"work", title:"IppoPay", role:"Data Science Intern",
+      when:"Jan 2026 – Feb 2026 · 2 mos",
+      teaser:"Hands-on with real-world data science tasks in the technology team.",
+      full:"Worked on assigned data science tasks, gaining hands-on exposure to real-world technology workflows.",
+      links:[
+        {label:"Offer letter", url:"https://drive.google.com/file/d/1CuK4EIyEJHVQfpuK0HuwLvANqYSuepeh/view"},
+        {label:"Completion letter", url:"https://drive.google.com/file/d/1_5Fu9iBPjYtnRswI-859dfu84qbRs2S4/view"}
+      ]},
+    { kind:"work", title:"yourit.team", role:"Database Administration Intern",
+      when:"Dec 2025 · 1 mo · Remote",
+      teaser:"Supporting real database administration workflows.",
+      full:"Supported database-related tasks and learned core concepts of database administration, helping maintain data accuracy, reliability and availability.",
+      links:[
+        {label:"Completion letter", url:"https://drive.google.com/file/d/1s--WEpd5KPzqQikcH1MSKkoyyBFq3Jf3/view"}
+      ]}
+  ];
+  // --- end edit area ---
+
+  var esc=function(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return '&#'+c.charCodeAt(0)+';'})};
+  var ok=function(u){return typeof u==='string' && /^https?:\/\//.test(u)};
+  var list=document.getElementById('exp-stops');
+  list.innerHTML = STOPS.map(function(s,i){
+    var links = (s.links||[]).filter(function(l){return ok(l.url)})
+      .map(function(l){return '<a href="'+esc(l.url)+'" target="_blank" rel="noopener">'+esc(l.label)+'</a>'}).join('');
+    return '<li class="exp-stop'+(s.kind==='work'?' milestone':'')+'" data-i="'+i+'">'+
+      '<div class="exp-card">'+
+        '<h3>'+esc(s.title)+'</h3><div class="exp-role">'+esc(s.role)+'</div><div class="exp-when">'+esc(s.when)+'</div>'+
+        '<div class="exp-body">'+
+          '<div class="exp-full" inert>'+esc(s.full)+(links?'<div class="exp-links">'+links+'</div>':'')+'</div>'+
+          '<button type="button" class="exp-tag" aria-expanded="false" aria-label="Peel to read more about '+esc(s.title)+'">'+
+            '<img src="assets/experience/tag-cover.webp" alt="">'+
+            '<span class="exp-teaser">'+esc(s.teaser||'')+'</span>'+
+            '<span class="exp-peel-hint">Click or drag corner to peel</span>'+
+            '<span class="exp-corner" aria-hidden="true"></span>'+
+          '</button>'+
+        '</div>'+
+      '</div></li>';
+  }).join('');
+
+  // play the owner's paper peel sound at very low volume
+  var peelAudio = new Audio('assets/experience/peel.mp3');
+  peelAudio.preload = 'auto';
+  peelAudio.volume = 0.35;
+  function peelSound(){
+    try{
+      var a = peelAudio.cloneNode();
+      a.volume = 0.35;
+      a.play().catch(function(){});
+    }catch(e){}
+  }
+
+  function peel(li){
+    if(li.classList.contains('peeled')) return;
+    li.classList.add('peeled');
+    li.querySelector('.exp-tag').setAttribute('aria-expanded','true');
+    var full=li.querySelector('.exp-full'); if(full) full.inert=false;
+    peelSound();
+  }
+  list.addEventListener('click', function(e){
+    var tag=e.target.closest('.exp-tag'); if(!tag) return;
+    peel(tag.closest('.exp-stop'));
+  });
+
+  // drag the corner upward past a threshold = peel
+  list.addEventListener('pointerdown', function(e){
+    var corner=e.target.closest('.exp-corner'); if(!corner) return;
+    var startY=e.clientY, li=corner.closest('.exp-stop'), done=false;
+    function move(ev){ if(!done && startY-ev.clientY>28){ done=true; peel(li); cleanup(); } }
+    function cleanup(){ removeEventListener('pointermove',move); removeEventListener('pointerup',cleanup); removeEventListener('pointercancel',cleanup); }
+    addEventListener('pointermove',move); addEventListener('pointerup',cleanup); addEventListener('pointercancel',cleanup);
+  });
+
+  // gentle flutter near the pointer (desktop), light auto-shake on touch devices
+  var fine = matchMedia('(pointer:fine)').matches, reduce = matchMedia('(prefers-reduced-motion:reduce)').matches, raf=null;
+  if(!reduce && fine){
+    document.addEventListener('pointermove', function(e){
+      if(raf) return; raf=requestAnimationFrame(function(){
+        raf=null;
+        list.querySelectorAll('.exp-stop:not(.peeled) .exp-tag').forEach(function(t){
+          var r=t.getBoundingClientRect();
+          var near = e.clientX>r.left-40 && e.clientX<r.right+40 && e.clientY>r.top-40 && e.clientY<r.bottom+40;
+          if(near && !t.classList.contains('gust')){ t.classList.add('gust'); setTimeout(function(){t.classList.remove('gust')},500); }
+        });
+      });
+    });
+  } else if(!reduce){
+    setInterval(function(){
+      var tags=list.querySelectorAll('.exp-stop:not(.peeled) .exp-tag');
+      if(tags.length){ var t=tags[Math.floor(Math.random()*tags.length)]; t.classList.add('gust'); setTimeout(function(){t.classList.remove('gust')},500); }
+    }, 2600);
+  }
+
+  // walker follows scroll position down the trail with a zero-refetch 3-frame walk cycle (desktop only)
+  var walker=document.getElementById('exp-walker'), wImgs=walker.querySelectorAll('img'), trailImg=document.getElementById('exp-trail-img'), trail=document.getElementById('exp-trail');
+  var seq=[0,1,2,1], stepTimer=null;
+  function showFrame(idx){for(var i=0;i<wImgs.length;i++)wImgs[i].classList.toggle('on',i===idx);}
+  function moveWalker(){
+    if(getComputedStyle(trailImg).display==='none') return;
+    var r=trail.getBoundingClientRect();
+    var p=Math.min(1,Math.max(0,(innerHeight*.5-r.top)/Math.max(1,r.height-innerHeight*.25)));
+    walker.style.top=(p*Math.max(0,r.height-66))+'px';
+    if(!reduce){
+      showFrame(seq[Math.floor(Math.abs(scrollY)/42)%seq.length]);
+      clearTimeout(stepTimer);
+      stepTimer=setTimeout(function(){showFrame(1);},260);
+    }
+  }
+  addEventListener('scroll',moveWalker,{passive:true}); addEventListener('resize',moveWalker,{passive:true}); moveWalker();
+})();
+</script>
+<!-- EXPERIENCE:END -->
 <section id="projects"><h2>Projects</h2><div id="plist"></div></section>
 <section id="certs"><h2>Certificates</h2><div id="wall"></div></section>
 <section id="contact"><h2>Write to me</h2><div id="env"><div id="addr"></div></div><h3>Tech platforms</h3><div class="cards" id="tech"></div><h3>Social</h3><div class="cards" id="social"></div></section></main>
